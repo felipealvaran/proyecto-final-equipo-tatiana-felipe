@@ -8,3 +8,8 @@ Sitio web colaborativo desarrollado para el proyecto final aplicando Git, GitHub
 
 ## Sitio publicado en GitHub Pages
 https://felipealvaran.github.io/proyecto-final-equipo-tatiana-felipe/
+
+## Verificación y checklist final
+- Estructura base, secciones individuales y estilos verificados.
+- Flujo de ramas, Pull Requests, revisiones cruzadas y resolución de conflictos ejecutado en equipo.
+- Publicación activa en GitHub Pages.
